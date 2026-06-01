@@ -169,5 +169,5 @@ If you use this code or data, please cite:
 
 ## Contact
 
-Chase Antonacci — chase.antonacci@gmail.com  
-Gotlib Lab, Department of Psychology, Stanford University
+Chase Antonacci — cantonac@stanford.edu  
+[Stanford Neurodevelopment Affect and Psychopathology Lab](https://snaplab.stanford.edu/) (PI: Gotlib), Department of Psychology, Stanford University
